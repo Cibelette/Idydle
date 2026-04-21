@@ -1,0 +1,48 @@
+{
+    "decorations": [
+        {
+            "id": "flower_pot",
+            "name": "Flower Pot",
+            "description": "A decorative pot for flowers.",
+            "cost": {
+                "wood": 2,
+                "stone": 1
+            },
+            "happiness_bonus": 5,
+            "unlock_level": 1
+        },
+        {
+            "id": "garden_bench",
+            "name": "Garden Bench",
+            "description": "A bench for creatures to relax.",
+            "cost": {
+                "wood": 5,
+                "metal": 2
+            },
+            "happiness_bonus": 10,
+            "unlock_level": 2
+        },
+        {
+            "id": "fountain",
+            "name": "Fountain",
+            "description": "A beautiful fountain that attracts creatures.",
+            "cost": {
+                "stone": 10,
+                "water": 3
+            },
+            "happiness_bonus": 15,
+            "unlock_level": 3
+        },
+        {
+            "id": "bird_feeder",
+            "name": "Bird Feeder",
+            "description": "A feeder to attract birds and enhance happiness.",
+            "cost": {
+                "wood": 3,
+                "seed": 1
+            },
+            "happiness_bonus": 8,
+            "unlock_level": 1
+        }
+    ]
+}

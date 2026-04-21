@@ -1,0 +1,46 @@
+{
+  "creatures": [
+    {
+      "id": "creature_1",
+      "name": "Fluffy",
+      "type": "herbivore",
+      "farming_speed": 1.0,
+      "happiness": 50,
+      "unlock_level": 1,
+      "resources_produced": [
+        {
+          "resource_id": "resource_1",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "creature_2",
+      "name": "Spike",
+      "type": "carnivore",
+      "farming_speed": 0.5,
+      "happiness": 60,
+      "unlock_level": 2,
+      "resources_produced": [
+        {
+          "resource_id": "resource_2",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "creature_3",
+      "name": "Buzzy",
+      "type": "insect",
+      "farming_speed": 0.8,
+      "happiness": 40,
+      "unlock_level": 3,
+      "resources_produced": [
+        {
+          "resource_id": "resource_3",
+          "amount": 1
+        }
+      ]
+    }
+  ]
+}

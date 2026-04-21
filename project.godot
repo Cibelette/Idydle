@@ -1,0 +1,26 @@
+[project.godot]
+[general]
+config_version=4
+name="Idydle"
+description="A semi-AFK game where players manage creatures, resources, and decorations."
+main_scene="res://scenes/Main/Main.tscn"
+icon="res://icon.png"
+
+[rendering]
+default_clear_color=Color(0.1, 0.1, 0.1, 1)
+
+[application]
+run/main_scene="res://scenes/Main/Main.tscn"
+run/width=1280
+run/height=720
+run/vsync=true
+
+[autoload]
+GameState="scripts/autoload/GameState.gd"
+SaveManager="scripts/autoload/SaveManager.gd"
+CreatureManager="scripts/autoload/CreatureManager.gd"
+ResourceManager="scripts/autoload/ResourceManager.gd"
+CraftingManager="scripts/autoload/CraftingManager.gd"
+DecorationManager="scripts/autoload/DecorationManager.gd"
+HappinessCalculator="scripts/autoload/HappinessCalculator.gd"
+UnlockManager="scripts/autoload/UnlockManager.gd"

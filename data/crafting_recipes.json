@@ -1,0 +1,59 @@
+{
+    "recipes": [
+        {
+            "name": "Wooden Table",
+            "ingredients": {
+                "Wood": 5,
+                "Nails": 2
+            },
+            "output": {
+                "item": "Wooden Table",
+                "quantity": 1
+            }
+        },
+        {
+            "name": "Stone Path",
+            "ingredients": {
+                "Stone": 3
+            },
+            "output": {
+                "item": "Stone Path",
+                "quantity": 4
+            }
+        },
+        {
+            "name": "Flower Pot",
+            "ingredients": {
+                "Clay": 2,
+                "Water": 1
+            },
+            "output": {
+                "item": "Flower Pot",
+                "quantity": 1
+            }
+        },
+        {
+            "name": "Wooden Fence",
+            "ingredients": {
+                "Wood": 3,
+                "Nails": 1
+            },
+            "output": {
+                "item": "Wooden Fence",
+                "quantity": 2
+            }
+        },
+        {
+            "name": "Garden Lamp",
+            "ingredients": {
+                "Wood": 2,
+                "Glass": 1,
+                "Oil": 1
+            },
+            "output": {
+                "item": "Garden Lamp",
+                "quantity": 1
+            }
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://scripts/systems/resource.gd" type="Script" id=1]
+
+[node name="ResourceNode" type="Node2D"]
+script = ExtResource( 1 )
+export (String) var resource_type
+export (int) var production_rate
+export (float) var production_interval
+export (int) var max_resources
+
+func _ready():
+    # Initialize resource production
+    pass
+
+func produce_resources():
+    # Logic for producing resources over time
+    pass
+
+func reset_resources():
+    # Logic for resetting resources when max is reached
+    pass

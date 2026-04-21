@@ -1,0 +1,32 @@
+{
+  "resources": [
+    {
+      "id": "wood",
+      "name": "Wood",
+      "description": "A basic resource used for crafting and building.",
+      "production_rate": 1,
+      "max_amount": 100
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "description": "A sturdy resource used for crafting and construction.",
+      "production_rate": 0.5,
+      "max_amount": 50
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "description": "Essential for keeping creatures happy and healthy.",
+      "production_rate": 2,
+      "max_amount": 200
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "description": "A valuable resource used for trading and crafting advanced items.",
+      "production_rate": 0.1,
+      "max_amount": 20
+    }
+  ]
+}

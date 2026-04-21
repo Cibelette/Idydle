@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://scripts/systems/creature.gd" type="Script" id=1]
+
+[node name="Creature" type="Node2D"]
+script = ExtResource( 1 )
+position = Vector2(0, 0)
+scale = Vector2(1, 1)
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = preload("res://path_to_creature_texture.png")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = RectangleShape2D.new()
+shape.extents = Vector2(16, 16)

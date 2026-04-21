@@ -1,0 +1,26 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://scripts/ui/hud.gd" type="Script" id=1]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource( 1 )
+
+[node name="HealthBar" type="ProgressBar"]
+rect_position = Vector2(10, 10)
+rect_size = Vector2(200, 20)
+value = 100
+max_value = 100
+anchor_right = 0.5
+anchor_bottom = 0.5
+
+[node name="ResourceDisplay" type="Label"]
+rect_position = Vector2(10, 40)
+text = "Resources: 0"
+
+[node name="CreatureStats" type="Label"]
+rect_position = Vector2(10, 70)
+text = "Creatures: 0"
+
+[node name="HappinessDisplay" type="Label"]
+rect_position = Vector2(10, 100)
+text = "Happiness: 100"
